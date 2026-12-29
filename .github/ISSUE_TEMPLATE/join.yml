@@ -1,0 +1,42 @@
+name: 申请加入 · AI Native 伙伴
+description: 想加入 GoGoFunction，先在这里留个底（正式报名走官网社区主版置顶帖）
+title: "[加入] <你的昵称> / <你熟练的工具或方向>"
+labels: ["join"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **正式报名请走官网 <https://gogofunction.com> 社区主版置顶帖（填登记 + 问卷）。**
+        这个 issue 只是公开留痕：方便大家互相看看谁在做什么，也方便我们联系你。
+        请不要在这里填写手机号、微信号、邮箱等个人信息。
+  - type: input
+    id: nickname
+    attributes:
+      label: 昵称 / GitHub 账号
+      placeholder: 例如：Rick / gogofunction0
+    validations:
+      required: true
+  - type: textarea
+    id: doing
+    attributes:
+      label: 你现在在用 Agent 做什么
+      description: 一句话就行：在什么场景、用什么工具、跑通了什么
+      placeholder: 例：用 WorkBuddy 做小红书运营，字幕/封面/选题都交给 Agent
+    validations:
+      required: true
+  - type: input
+    id: stack
+    attributes:
+      label: 常用工具 / 模型 / 语言
+      placeholder: 例：WorkBuddy、Claude Code、Python、MCP
+    validations:
+      required: false
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: 确认
+      options:
+        - label: 我已读过 CLI 包内 RULES.md，认同异步协作、资源共享的方式
+          required: true
+        - label: 我知道正式报名要回官网填登记 + 问卷，走小组面试
+          required: true
